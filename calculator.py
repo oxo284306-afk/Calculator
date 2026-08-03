@@ -1,20 +1,26 @@
-print("=== Calculator ===\n")
-
-num1 = float(input("Enter first number: "))
-op = input("Enter operation(+, -, *, /): ")
-num2 = float(input("Enter second number: "))
-
-if op == '+':
-    print("Result: ", num1 + num2)
-elif op == '-':
-    print("Result: ", num1 - num2)
-elif op == '*':
-        print("Result: ", num1 * num2)
-elif op == '/':
-    if num2 != 0:
-          print("Result: ", num1 / num2)
+def calculate(num1, op, num2):
+    if op == '+':
+        return num1 + num2
+    elif op == '-':
+        return num1 - num2
+    elif op == '*':
+        return num1 * num2
+    elif op == '/':
+        if num2 != 0:
+            return num1 / num2
+        else:
+            return "Cannot divide py zero!"
     else:
-         print("Cannot divide py zero!")
-else:
-     print("Invalid operation!")
-     
+        return "Invalid operation!"
+
+def main():
+    print("=== Calculator ===\n")
+
+    num1 = float(input("Enter first number: "))
+    op = input("Enter operation(+, -, *, /): ")
+    num2 = float(input("Enter second number: "))
+
+    result = calculate(num1, op, num2)
+    print("Result: ", result)
+
+main()
