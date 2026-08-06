@@ -1,0 +1,6 @@
+9.0 - 3.0 = 6.0
+sqrt(25.0) = 5.0
+200.0 percet 15.0 = Invalid operation!
+15.0 percent 200.0 = 30.0
+50.0 percent 20.0 = 10.0
+50.0 percent 20.0 = 10.0
